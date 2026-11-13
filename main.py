@@ -84,6 +84,8 @@ async def health_check():
 if __name__ == "__main__":
     import uvicorn
     
+import utils.transport
+import utils.session
     print("ðŸš€ Starting Gold Rate Management System")
     print("ðŸ“Š Admin Dashboard: http://localhost:8000/admin")
     print("ðŸ”Œ API Documentation: http://localhost:8000/docs")
